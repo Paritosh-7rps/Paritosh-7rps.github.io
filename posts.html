@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Writing — Paritosh Mahto</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">Paritosh Mahto</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="posts.html" class="active">Writing</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+    <div class="nav-right">
+      <button id="theme-btn" class="theme-btn" aria-label="Toggle theme">☾</button>
+      <button id="nav-burger" class="nav-burger" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</nav>
+<div id="mobile-nav" class="mobile-nav">
+  <a href="index.html">Home</a>
+  <a href="posts.html">Writing</a>
+  <a href="about.html">About</a>
+</div>
+
+<header class="page-header">
+  <div class="page-header-inner">
+    <h1>Writing</h1>
+    <p>Research, tutorials, and deep dives on machine learning and AI.</p>
+  </div>
+</header>
+
+<section class="section">
+  <div class="container">
+
+    <div class="posts-filters">
+      <button class="filter-btn active" data-tag="all">All</button>
+      <button class="filter-btn" data-tag="ml">ML</button>
+      <button class="filter-btn" data-tag="ai">Agentic AI</button>
+      <button class="filter-btn" data-tag="math">Math</button>
+      <button class="filter-btn" data-tag="code">Tutorial</button>
+      <button class="filter-btn" data-tag="review">Papers</button>
+    </div>
+
+    <div class="posts-grid">
+
+      <a href="post.html" class="post-card" data-tags="ml ai">
+        <div class="post-card-meta">
+          <span class="tag">Machine Learning</span>
+          <span class="tag">Agentic AI</span>
+          <span class="post-card-date">2026-02-28</span>
+        </div>
+        <h3 class="post-card-title">Classical ML in the Era of Agentic AI</h3>
+        <p class="post-card-excerpt">
+          How foundational algorithms are being repurposed within modern agentic AI pipelines.
+          What survives the deep learning wave, and why it matters more than ever.
+        </p>
+        <div class="post-card-footer">
+          <span>12 min · 48 refs</span>
+          <span class="read-link">Read →</span>
+        </div>
+      </a>
+
+      <div class="post-card" data-tags="math" style="opacity:0.5;cursor:default;">
+        <div class="post-card-meta">
+          <span class="tag">Mathematics</span>
+          <span class="post-card-date">Draft</span>
+        </div>
+        <h3 class="post-card-title">The Geometry of Gradient Descent</h3>
+        <p class="post-card-excerpt">
+          Why loss surfaces look the way they do, and how curvature in high-dimensional spaces
+          shapes every training run. Saddle points, local minima, and why SGD escapes them.
+        </p>
+        <div class="post-card-footer">
+          <span>~9 min</span>
+          <span>Coming soon</span>
+        </div>
+      </div>
+
+      <div class="post-card" data-tags="code ml" style="opacity:0.5;cursor:default;">
+        <div class="post-card-meta">
+          <span class="tag">Tutorial</span>
+          <span class="post-card-date">Draft</span>
+        </div>
+        <h3 class="post-card-title">Random Forests From Scratch in Python</h3>
+        <p class="post-card-excerpt">
+          Building a fully functional random forest — from a single decision tree node to
+          out-of-bag error estimation and feature importance.
+        </p>
+        <div class="post-card-footer">
+          <span>~15 min</span>
+          <span>Coming soon</span>
+        </div>
+      </div>
+
+      <div class="post-card" data-tags="review ai" style="opacity:0.5;cursor:default;">
+        <div class="post-card-meta">
+          <span class="tag">Paper Review</span>
+          <span class="post-card-date">Draft</span>
+        </div>
+        <h3 class="post-card-title">Attention Is All You Need — A Re-read in 2026</h3>
+        <p class="post-card-excerpt">
+          Revisiting the original Transformer paper with hindsight — what the authors got right,
+          what the field learned the hard way, and what remains open.
+        </p>
+        <div class="post-card-footer">
+          <span>~10 min</span>
+          <span>Coming soon</span>
+        </div>
+      </div>
+
+      <div class="post-card" data-tags="ml math" style="opacity:0.5;cursor:default;">
+        <div class="post-card-meta">
+          <span class="tag">Machine Learning</span>
+          <span class="post-card-date">Draft</span>
+        </div>
+        <h3 class="post-card-title">Bias–Variance Tradeoff: Intuition Beyond the Formula</h3>
+        <p class="post-card-excerpt">
+          Building a true intuition for why overfitting and underfitting emerge, and how
+          regularization sits in the middle.
+        </p>
+        <div class="post-card-footer">
+          <span>~8 min</span>
+          <span>Coming soon</span>
+        </div>
+      </div>
+
+      <div class="post-card" data-tags="code ai" style="opacity:0.5;cursor:default;">
+        <div class="post-card-meta">
+          <span class="tag">Tutorial</span>
+          <span class="tag">Agentic AI</span>
+          <span class="post-card-date">Draft</span>
+        </div>
+        <h3 class="post-card-title">Building an ML-Powered Agent with Tool Use</h3>
+        <p class="post-card-excerpt">
+          Giving a language model classical ML tools — scikit-learn classifiers, feature
+          selectors, and evaluation metrics — as callable functions.
+        </p>
+        <div class="post-card-footer">
+          <span>~18 min</span>
+          <span>Coming soon</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="nav-logo">Paritosh Mahto</a>
+      <p>Writing about machine learning, mathematics, and the systems shaping the future of AI.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Pages</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="posts.html">Writing</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Topics</h4>
+      <ul>
+        <li><a href="posts.html">Classical ML</a></li>
+        <li><a href="posts.html">Agentic AI</a></li>
+        <li><a href="posts.html">Mathematics</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Links</h4>
+      <ul>
+        <li><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://twitter.com/" target="_blank" rel="noopener">Twitter</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Paritosh Mahto</span>
+    <span>Inspired by Distill · OpenAI · MIT</span>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
